@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Anam Asjad — Data Scientist & ML Engineer</title>
+<meta name="description" content="Portfolio of Anam Asjad — Data Scientist specializing in Machine Learning, NLP, and Computer Vision."/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231B2A30'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='14' font-weight='700' text-anchor='middle' fill='%235EEAD4'%3EAA%3C/text%3E%3C/svg%3E"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+<div class="shell">
+
+  <!-- NAVIGATION -->
+  <nav class="nav">
+    <a href="#" class="logo" onclick="showPage('about',null);return false;">Anam<span>.</span></a>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Toggle navigation">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <button class="nav-link active" data-page="about" onclick="showPage('about',this)">About</button>
+      <button class="nav-link" data-page="skills" onclick="showPage('skills',this)">Skills</button>
+      <button class="nav-link" data-page="projects" onclick="showPage('projects',this)">Projects</button>
+      <button class="nav-link" data-page="certifications" onclick="showPage('certifications',this)">Certifications</button>
+      <button class="nav-link" data-page="contact" onclick="showPage('contact',this)">Contact</button>
+    </div>
+  </nav>
+
+  <div class="body-split">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar-wrap">
+      <div class="sidebar-card">
+        <div class="avatar-box">AA</div>
+        <div class="s-name">Anam Asjad</div>
+        <div class="s-badge">Data Scientist</div>
+        <div class="s-divider"></div>
+        <div class="s-info-row">
+          <div class="s-icon-box">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+          </div>
+          <div class="s-info-text">
+            <div class="s-label">Email</div>
+            <a href="mailto:anam.asjad00@gmail.com" class="s-val s-link">anam.asjad00@gmail.com</a>
+          </div>
+        </div>
+        <div class="s-info-row">
+          <div class="s-icon-box">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          </div>
+          <div class="s-info-text">
+            <div class="s-label">Location</div>
+            <div class="s-val">Gujrat, Pakistan</div>
+          </div>
+        </div>
+        <div class="s-socials">
+          <a class="s-soc" href="https://www.linkedin.com/in/anam-asjad-06a024384/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.339 18.337v-8.49H5.667v8.49h2.672zM7.003 8.586a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1zm11.335 9.751V13.67c0-2.474-.535-4.376-3.425-4.376-1.388 0-2.32.762-2.701 1.485h-.038V9.847H9.612v8.49h2.672v-4.2c0-1.107.21-2.18 1.583-2.18 1.353 0 1.372 1.267 1.372 2.252v4.128h2.672z"/></svg>
+          </a>
+          <a class="s-soc" href="https://github.com/Anam-asjad" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+          <a class="s-soc" href="mailto:anam.asjad00@gmail.com" aria-label="Email">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+      <!-- ═══════════ ABOUT ═══════════ -->
+      <section id="about" class="page active">
+        <div class="page-label">About Me</div>
+        <h1 class="section-title">Data Scientist &<br/>ML Engineer</h1>
+        <div class="title-bar"></div>
+
+        <p class="bio">Computer Science undergraduate specializing in Data Science, Machine Learning, and Natural Language Processing. I design end-to-end ML systems — from IoT-integrated agricultural monitoring to real-time computer vision applications.</p>
+        <p class="bio">Proficient in Python, SQL, and modern ML frameworks like TensorFlow, Scikit-learn, and OpenCV, with a strong foundation in data analysis and visualization using Power BI and Tableau.</p>
+        <p class="bio">My ultimate goal is to evolve into a proficient Data Scientist, AI/ML Engineer, and LLM Engineer — contributing to innovative solutions that make a tangible impact.</p>
+
+        <h2 class="sub-heading">What I'm Doing</h2>
+        <div class="title-bar"></div>
+
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3 class="card-title">Machine Learning & Predictive Modeling</h3>
+            <p class="card-desc">Building models that uncover patterns in data and deliver actionable insights for decision-making.</p>
+            <span class="card-tag">Python · TensorFlow · Scikit-learn</span>
+          </div>
+          <div class="card">
+            <div class="card-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3 class="card-title">Natural Language Processing</h3>
+            <p class="card-desc">Exploring transformers, LLMs, and text analytics to make machines understand and generate human language.</p>
+            <span class="card-tag">Transformers · HuggingFace · NLTK</span>
+          </div>
+          <div class="card">
+            <div class="card-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="10"/></svg>
+            </div>
+            <h3 class="card-title">Computer Vision</h3>
+            <p class="card-desc">Real-time systems using OpenCV and deep learning — from facial landmark detection to CNN-based classifiers.</p>
+            <span class="card-tag">OpenCV · Keras · CNN</span>
+          </div>
+          <div class="card">
+            <div class="card-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3 class="card-title">Data Visualisation & Storytelling</h3>
+            <p class="card-desc">Creating clear, interactive dashboards and visualizations that transform complex datasets into narratives.</p>
+            <span class="card-tag">Power BI · Tableau · Seaborn</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ SKILLS ═══════════ -->
+      <section id="skills" class="page">
+        <div class="page-label">My Toolkit</div>
+        <h1 class="section-title">Skills & Technologies</h1>
+        <div class="title-bar"></div>
+
+        <h3 class="group-label">Programming Languages</h3>
+        <div class="chips">
+          <span class="chip"><span class="chip-dot"></span>Python</span>
+          <span class="chip"><span class="chip-dot"></span>SQL</span>
+          <span class="chip"><span class="chip-dot"></span>JavaScript</span>
+          <span class="chip"><span class="chip-dot"></span>HTML / CSS</span>
+        </div>
+
+        <div class="skill-divider"></div>
+        <h3 class="group-label">Machine Learning & AI</h3>
+        <div class="chips">
+          <span class="chip"><span class="chip-dot"></span>TensorFlow</span>
+          <span class="chip"><span class="chip-dot"></span>Keras</span>
+          <span class="chip"><span class="chip-dot"></span>Scikit-learn</span>
+          <span class="chip"><span class="chip-dot"></span>OpenCV</span>
+          <span class="chip"><span class="chip-dot"></span>HuggingFace</span>
+          <span class="chip"><span class="chip-dot"></span>Transformers</span>
+          <span class="chip"><span class="chip-dot"></span>LLMs</span>
+          <span class="chip"><span class="chip-dot"></span>NLTK</span>
+        </div>
+
+        <div class="skill-divider"></div>
+        <h3 class="group-label">Proficiency Level</h3>
+        <div class="bars-grid">
+          <div>
+            <div class="bar-row"><div class="bar-top"><span class="bar-lbl">Python & ML Frameworks</span><span class="bar-pct">90%</span></div><div class="bar-track"><div class="bar-fill" data-width="90"></div></div></div>
+            <div class="bar-row"><div class="bar-top"><span class="bar-lbl">NLP & Transformers</span><span class="bar-pct">85%</span></div><div class="bar-track"><div class="bar-fill" data-width="85"></div></div></div>
+            <div class="bar-row"><div class="bar-top"><span class="bar-lbl">Computer Vision</span><span class="bar-pct">82%</span></div><div class="bar-track"><div class="bar-fill" data-width="82"></div></div></div>
+          </div>
+          <div>
+            <div class="bar-row"><div class="bar-top"><span class="bar-lbl">Data Visualisation</span><span class="bar-pct">80%</span></div><div class="bar-track"><div class="bar-fill" data-width="80"></div></div></div>
+            <div class="bar-row"><div class="bar-top"><span class="bar-lbl">SQL & Databases</span><span class="bar-pct">75%</span></div><div class="bar-track"><div class="bar-fill" data-width="75"></div></div></div>
+            <div class="bar-row"><div class="bar-top"><span class="bar-lbl">Web Development</span><span class="bar-pct">60%</span></div><div class="bar-track"><div class="bar-fill" data-width="60"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-divider"></div>
+        <h3 class="group-label">Data, Tools & Workflow</h3>
+        <div class="chips">
+          <span class="chip"><span class="chip-dot"></span>Power BI</span>
+          <span class="chip"><span class="chip-dot"></span>Tableau</span>
+          <span class="chip"><span class="chip-dot"></span>Pandas</span>
+          <span class="chip"><span class="chip-dot"></span>NumPy</span>
+          <span class="chip"><span class="chip-dot"></span>Matplotlib</span>
+          <span class="chip"><span class="chip-dot"></span>Seaborn</span>
+          <span class="chip"><span class="chip-dot"></span>Jupyter</span>
+          <span class="chip"><span class="chip-dot"></span>Google Colab</span>
+          <span class="chip"><span class="chip-dot"></span>Git / GitHub</span>
+          <span class="chip"><span class="chip-dot"></span>VS Code</span>
+        </div>
+      </section>
+
+      <!-- ═══════════ PROJECTS ═══════════ -->
+      <section id="projects" class="page">
+        <div class="page-label">Portfolio</div>
+        <h1 class="section-title">Projects</h1>
+        <div class="title-bar"></div>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <div class="proj-icon" style="background:rgba(94,234,212,0.12);color:#5EEAD4;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6M12 22v-6M2 12h6M22 12h-6"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <div class="proj-meta">
+              <h3 class="proj-title">Smart Agricultural Monitoring System</h3>
+              <div class="proj-type">IoT · Machine Learning · Crop Intelligence</div>
+            </div>
+            <a class="proj-link" href="https://github.com/Anam-asjad" target="_blank" rel="noopener">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              View Code
+            </a>
+          </div>
+          <ul class="bullets">
+            <li>Engineered an integrated IoT and ML platform that predicts crop yield, detects plant diseases, and optimizes irrigation through real-time sensor data analysis.</li>
+            <li>Built and trained classification models on soil-moisture, temperature, and humidity inputs to recommend optimal irrigation cycles, reducing simulated water waste.</li>
+            <li>Implemented an automated alert pipeline that flags disease symptoms and abnormal sensor readings, enabling early intervention before crop loss.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">IoT Sensors</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Matplotlib</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <div class="proj-icon" style="background:rgba(251,191,36,0.12);color:#FBBF24;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <div class="proj-meta">
+              <h3 class="proj-title">Driver Drowsiness Detection System</h3>
+              <div class="proj-type">Computer Vision · Deep Learning · Real-Time Safety</div>
+            </div>
+            <a class="proj-link" href="https://github.com/Anam-asjad" target="_blank" rel="noopener">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              View Code
+            </a>
+          </div>
+          <ul class="bullets">
+            <li>Developed a real-time computer vision system that detects driver fatigue by tracking eye closure (EAR), blink frequency, and head pose using webcam input.</li>
+            <li>Trained a CNN-based classifier on facial landmark data to distinguish alert vs. drowsy states, triggering audible alerts within seconds of detection.</li>
+            <li>Designed the model for low-latency inference on standard hardware, making it deployable in resource-constrained vehicle environments.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">Dlib</span>
+            <span class="tag">TensorFlow / Keras</span>
+            <span class="tag">CNN</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <div class="proj-icon" style="background:rgba(167,139,250,0.12);color:#A78BFA;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <div class="proj-meta">
+              <h3 class="proj-title">Intelligent NLP Chatbot</h3>
+              <div class="proj-type">Natural Language Processing · Transformers · LLM</div>
+            </div>
+            <a class="proj-link" href="https://github.com/Anam-asjad" target="_blank" rel="noopener">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              View Code
+            </a>
+          </div>
+          <ul class="bullets">
+            <li>Designed and implemented a conversational chatbot leveraging transformer-based language models to handle user queries with contextual understanding.</li>
+            <li>Applied tokenization, intent classification, and response generation techniques to improve conversational accuracy and user engagement.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">HuggingFace Transformers</span>
+            <span class="tag">NLTK</span>
+            <span class="tag">LLMs</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- ═══════════ CERTIFICATIONS ═══════════ -->
+      <section id="certifications" class="page">
+        <div class="page-label">Credentials</div>
+        <h1 class="section-title">Certifications & Education</h1>
+        <div class="title-bar"></div>
+
+        <h3 class="group-label" style="margin-top:0;">Certifications</h3>
+
+        <div class="cert-card">
+          <div class="cert-logo">
+            <img src="assets/logos/meta.svg" alt="Meta logo"/>
+          </div>
+          <div class="cert-info">
+            <h4 class="cert-title">Introduction to Frontend Development</h4>
+            <div class="cert-issuer">Meta · Professional Certificate</div>
+            <div class="cert-year">Issued 2025</div>
+            <p class="cert-desc">Built a strong foundation in modern web development, including HTML, CSS, JavaScript, and basic React for creating responsive user interfaces.</p>
+          </div>
+          <div class="verified">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            Verified
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-logo">
+            <img src="assets/logos/umich.svg" alt="University of Michigan logo"/>
+          </div>
+          <div class="cert-info">
+            <h4 class="cert-title">Capstone: Retrieving, Processing & Visualizing Data with Python</h4>
+            <div class="cert-issuer">University of Michigan · Coursera</div>
+            <div class="cert-year">Issued 2025</div>
+            <p class="cert-desc">Learned to collect, process, and analyze data using Python, including building data-driven solutions and visualizing insights effectively.</p>
+          </div>
+          <div class="verified">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+            Verified
+          </div>
+        </div>
+
+        <h3 class="group-label">Education</h3>
+
+        <div class="cert-card">
+          <div class="cert-logo">
+            <img src="assets/logos/uog.svg" alt="University of Gujrat logo"/>
+          </div>
+          <div class="cert-info">
+            <h4 class="cert-title">Bachelor of Science in Computer Science (BSCS)</h4>
+            <div class="cert-issuer">University of Gujrat</div>
+            <div class="cert-year">2023 – 2027</div>
+            <p class="cert-desc">Pursuing a degree focused on computing, software development, and data science, with growing specialization in Artificial Intelligence and Machine Learning.</p>
+          </div>
+        </div>
+
+        <h3 class="group-label">Non-Technical Skills</h3>
+        <div class="soft-pills">
+          <span class="pill">Accountability</span>
+          <span class="pill">Collaboration</span>
+          <span class="pill">Leadership</span>
+          <span class="pill">Problem-Solving</span>
+          <span class="pill">Creativity</span>
+          <span class="pill">Decision-Making</span>
+          <span class="pill">Time Management</span>
+          <span class="pill">Multi-tasker</span>
+        </div>
+      </section>
+
+      <!-- ═══════════ CONTACT ═══════════ -->
+      <section id="contact" class="page">
+        <div class="page-label">Get in Touch</div>
+        <h1 class="section-title">Contact Me</h1>
+        <div class="title-bar"></div>
+        <p class="bio" style="margin-bottom:26px;">Open to ML/AI collaborations, data science opportunities, and research projects. Feel free to reach out!</p>
+
+        <div class="contact-grid">
+          <a class="c-card" href="mailto:anam.asjad00@gmail.com">
+            <div class="c-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+            </div>
+            <div>
+              <div class="c-label">Email</div>
+              <div class="c-val">anam.asjad00@gmail.com</div>
+            </div>
+          </a>
+          <a class="c-card" href="https://www.linkedin.com/in/anam-asjad-06a024384/" target="_blank" rel="noopener">
+            <div class="c-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.339 18.337v-8.49H5.667v8.49h2.672zM7.003 8.586a1.55 1.55 0 1 0 0-3.1 1.55 1.55 0 0 0 0 3.1zm11.335 9.751V13.67c0-2.474-.535-4.376-3.425-4.376-1.388 0-2.32.762-2.701 1.485h-.038V9.847H9.612v8.49h2.672v-4.2c0-1.107.21-2.18 1.583-2.18 1.353 0 1.372 1.267 1.372 2.252v4.128h2.672z"/></svg>
+            </div>
+            <div>
+              <div class="c-label">LinkedIn</div>
+              <div class="c-val">linkedin.com/in/anam-asjad</div>
+            </div>
+          </a>
+          <a class="c-card" href="https://github.com/Anam-asjad" target="_blank" rel="noopener">
+            <div class="c-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </div>
+            <div>
+              <div class="c-label">GitHub</div>
+              <div class="c-val">github.com/Anam-asjad</div>
+            </div>
+          </a>
+          <div class="c-card">
+            <div class="c-icon">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            </div>
+            <div>
+              <div class="c-label">Location</div>
+              <div class="c-val">Gujrat, Pakistan</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" onsubmit="return handleSubmit(event)">
+          <div class="form-row">
+            <div>
+              <label class="form-label">Your Name</label>
+              <input class="form-field" type="text" name="name" placeholder="Enter your full name" required/>
+            </div>
+            <div>
+              <label class="form-label">Email Address</label>
+              <input class="form-field" type="email" name="email" placeholder="your.email@example.com" required/>
+            </div>
+          </div>
+          <label class="form-label">Subject</label>
+          <input class="form-field" type="text" name="subject" placeholder="What's this about?" required/>
+          <label class="form-label">Message</label>
+          <textarea class="form-field" name="message" placeholder="Write your message here..." required></textarea>
+          <button class="submit-btn" type="submit">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            <span>Send Message</span>
+          </button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </section>
+
+    </main>
+  </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
